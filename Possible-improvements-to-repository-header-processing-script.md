@@ -1,3 +1,7 @@
+### Revised header script
+
+https://gist.github.com/markfullmer/cb1cb58924a89650ea5abbb1baf78757
+
 ### Move the checking for .txt files out of process_file and into process_files
 
 This reduces indentation & unnecessary debugging.
