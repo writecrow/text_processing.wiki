@@ -80,7 +80,7 @@ Reference: https://gist.github.com/garrettdreyfus/8153571
 > instructor --> 1329
 > institution --> UA
 
-Components can then be assigned by key, rather than numerically (e.g., `headers['Course Year']`):
+Components can then be assigned by key, rather than numerically (e.g., `data['Assignment']`):
 
 ```python
 print("<" + key + ": " + value + ">", file=output_file)
