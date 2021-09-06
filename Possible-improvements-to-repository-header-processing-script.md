@@ -1,4 +1,6 @@
-### Move the checking for .txt files out of process_file and into process_files (reduces indentation & unnecessary debugging):
+### Move the checking for .txt files out of process_file and into process_files
+
+This reduces indentation & unnecessary debugging.
 
 ```diff
  def process_directory(directory_name):
@@ -11,7 +13,7 @@
              process_file(os.path.join(cwd, dirpath, filename))
 ```
 
-### Use "continue" syntax in conditionals to avoid over indentation:
+### Use "continue" syntax in conditionals to avoid indentation
 
 
 #### Before
