@@ -11,7 +11,7 @@
              process_file(os.path.join(cwd, dirpath, filename))
 ```
 
-## Use "continue" syntax in conditionals to avoid over indentation:
+### Use "continue" syntax in conditionals to avoid over indentation:
 
 
 #### Before
