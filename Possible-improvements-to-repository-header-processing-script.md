@@ -50,8 +50,6 @@ reply = str(input(question +' (Y/n): ')).lower().strip()
 debug = True
 if reply == 'n':
     debug = False
-if debug:
-    print('Debugging is on...')
 ```
 
 Reference: https://gist.github.com/garrettdreyfus/8153571
