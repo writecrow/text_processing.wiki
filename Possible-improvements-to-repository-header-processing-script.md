@@ -73,12 +73,14 @@ Reference: https://gist.github.com/garrettdreyfus/8153571
         x = input('Press enter to continue')
 ```
 
-> Filename components:
-> course --> 106
-> assignment --> PO
-> document_type --> LP
-> instructor --> 1329
-> institution --> UA
+> FILENAME COMPONENTS:
+
+> Course Number --> 106
+> Assignment --> VA
+> Document Type --> LP
+> Instructor --> 1354
+> Institution --> UA
+
 
 Components can then be assigned by key, rather than numerically (e.g., `data['Assignment']`):
 
