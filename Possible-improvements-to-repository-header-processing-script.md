@@ -96,5 +96,6 @@ all_filepath_parts = splitall(filename)
 # Get the last 4 items from the end of the directory structure, excluding the final filename.
 end_filepath_parts = all_filepath_parts[-5:-1]
 # => ('ENGL106', 'Fall 2017', '1011', 'Language Awareness')
+```
 
 Reference: https://www.learnpython.dev/03-intermediate-python/20-advanced-looping/50-slicing/
