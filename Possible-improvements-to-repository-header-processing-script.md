@@ -1,4 +1,4 @@
-## Move the checking for .txt files out of process_file and into process_files (reduces indentation & unnecessary debugging):
+### Move the checking for .txt files out of process_file and into process_files (reduces indentation & unnecessary debugging):
 
 ```diff
  def process_directory(directory_name):
@@ -14,7 +14,7 @@
 ## Use "continue" syntax in conditionals to avoid over indentation:
 
 
-### Before
+#### Before
 
 ```diff
 for line in textfile:
@@ -25,7 +25,7 @@ for line in textfile:
         print(new_line, file = output_file)
 ```
 
-### After
+#### After
 
 ```diff
 for line in textfile:
@@ -40,7 +40,7 @@ for line in textfile:
 Reference: https://www.geeksforgeeks.org/python-continue-statement/
 
 
-## Prompt for whether to do debugging:
+### Prompt for whether to do debugging:
 
 ```python
 question="Do you want to include debugging?"
@@ -54,7 +54,7 @@ if debug:
 
 Reference: https://gist.github.com/garrettdreyfus/8153571
 
-## Put filename and filepath parts into dictionary:
+### Put filename and filepath parts into dictionary:
 
 ```python
 relative_filename = os.path.split(filename)[1]
@@ -84,7 +84,7 @@ Components can then be assigned by key, rather than numerically (e.g., `headers[
 print("<" + key + ": " + value + ">", file=output_file)
 ```
 
-## Count backwars from end of path parts, rather than forward
+### Count backwards from end of path parts, rather than forward
 This avoids problems with operating system differences and unexpected subdirectories.
 
 ```python
