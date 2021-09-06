@@ -57,18 +57,20 @@ Reference: https://gist.github.com/garrettdreyfus/8153571
 ### Put filename and filepath parts into dictionary:
 
 ```python
-relative_filename = os.path.split(filename)[1]
-# Split filename on underscore character: 106_VA_LP_1342_UA => ('106', 'VA', 'LP', '1342', 'UA')
-filename_parts = os.path.splitext(relative_filename)[0].split('_')
-filename_components = ["course", "assignment", "document_type", "instructor", "institution"]
-# Merge parts into dictionary.
-components = dict(zip(filename_components, filename_parts))
-if debug:
-    print('Filename:', relative_filename)
-    print('Filename components:')
-    for key, value in components.items():
-        print(key, '-->', value)
-    x = input('Press enter to continue')
+    filename_keys = ["Course Number", "Assignment", "Document Type", "Instructor", "Institution"]
+    relative_filename = os.path.split(filename)[1]
+    # Split filename on underscore character: 106_VA_LP_1342_UA => ('106', 'VA', 'LP', '1342', 'UA')
+    filename_parts = os.path.splitext(relative_filename)[0].split('_')
+    # Merge parts into dictionary.
+    data = dict(zip(filename_keys, filename_parts))
+    if debug:
+        print()
+        print('FILENAME COMPONENTS:')
+        print()
+        for key, value in data.items():
+            print(key, '-->', value)
+        print()
+        x = input('Press enter to continue')
 ```
 
 > Filename components:
